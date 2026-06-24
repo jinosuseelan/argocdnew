@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: jino-caddy
+  namespace: jino
+  annotations:
+    kubernetes.io/change-cause: "image tag updating to caddynline-perl for nginx"
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: caddy
+  template:
+    metadata:
+      labels:
+        app: caddy
+    spec:
+      containers:
+      - name: c1
+        image: jesuswithme/ngindemos
+          
