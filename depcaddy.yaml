@@ -17,5 +17,5 @@ spec:
     spec:
       containers:
       - name: c1
-        image: jesuswithme/ngindemos
+        image: caddy
           
